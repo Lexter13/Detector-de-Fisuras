@@ -1,0 +1,6 @@
+Estructural_Diagonal
+Estructural_Horizontal
+Estructural_Vertical
+Superficial_Diagonal
+Superficial_Horizontal
+Superficial_Vertical
